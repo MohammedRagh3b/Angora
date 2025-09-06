@@ -1,0 +1,476 @@
+
+
+/************** start glubal style **********/
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+
+ h1 , h2,h3 ,h4 , h5 , h6 ,a{
+  font-family: "Poppins", sans-serif;
+  
+}
+
+
+span , p{
+  font-family: "Open Sans", sans-serif;
+}
+
+
+.w-95{
+  width: 95%;
+
+}
+
+
+.main-color{
+  background-color: #F25454 ;
+}
+.text-main{
+  color:#F25454 ;
+}
+
+
+.myb{
+  max-width: 600px;
+}
+
+.w-700{
+    max-width: 700px;
+}
+.w-8{
+  width: 8%;
+}
+
+
+
+.main-title h3{
+
+  opacity: 0.18;
+    line-height: 38px;
+  font-size: 60px;
+  font-weight: 900;
+  
+}
+
+.main-title h2{
+  position: absolute;
+  top:5px;
+  font-weight: 700;
+  line-height: 38px;
+  font-size: 38px;
+
+}
+
+.main-title h2::after{
+  content: "";
+  position: absolute;
+  width: 25%;
+  height: 2px;
+  background-color: black;
+  bottom: -20%;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: 0.5s;
+}
+
+.main-title:hover h2::after{
+  width: 38%;
+} 
+
+
+
+
+
+/**************** end glubal style *******************/
+
+
+/************************************* Start Nav Style *******************/
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+  color:#F25454;
+}
+.nav-link:focus,
+.nav-link:hover {
+  color:#F25454;
+}
+
+nav #icon i:hover {
+  color: #F25454;
+  cursor: pointer;
+}
+
+#my-nav .navbar-nav .nav-link{
+  font-size: 13px;
+  line-height: 25px;
+  font-weight: 600;
+}
+
+#my-nav button:hover{
+ color: #F25454 !important;
+ background-color: #F25454;
+}
+
+
+
+
+/************************************ end Nav Style ************************/
+
+
+
+/************************************* Start Header Style *********************/
+
+
+
+#header .carousel-control-prev {
+  top: 49%;
+  width: 50px;
+  /* height: 52px; */
+  height: 7%;
+  z-index: 1;
+  left: 0;
+  overflow: hidden;
+}
+
+header h1{
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 70px;
+  line-height: 70px;
+
+}
+
+#header .carousel-control-next {
+  top: 56%;
+  width: 50px;
+  /* height: 52px; */
+    height: 7%;
+  left: 0;
+  z-index: 1;
+ overflow: hidden;
+}
+
+
+
+  #header .carousel-control-prev::before ,
+  #header .carousel-control-next::before {
+        content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: white;
+  transition: left 0.5s ease-out;
+  z-index: -1;
+    }
+
+  #header .carousel-control-prev:hover::before ,
+  #header .carousel-control-next:hover::before {
+  left: 0; 
+}
+  
+
+
+
+.carousel-control-prev:hover .carousel-control-prev-icon,
+.carousel-control-prev:focus .carousel-control-prev-icon,
+.carousel-control-next:hover .carousel-control-next-icon,
+.carousel-control-next:focus .carousel-control-next-icon {
+  filter: invert(48%) sepia(65%) saturate(2318%) hue-rotate(326deg) brightness(98%) contrast(98%);
+}
+
+#header .item1 {
+  background-image: url(../Images/slideshow-1.jpg);
+  background-position: center;
+  background-size: cover;
+}
+
+#header .item2 {
+  background-image: url(../Images/slideshow-2.jpg);
+  background-position: center;
+  background-size: cover;
+}
+
+#header .item3 {
+  background-image: url(../Images/slideshow-3.jpg);
+  background-position: center;
+  background-size: cover;
+}
+
+#header .item{
+    transform: translateX(100%);
+    transition: transform 0.9s ;
+}
+
+#header:hover .item{
+    transform: translateX(0);
+}
+ #header .shap{
+    position: absolute;
+    width: 30px;
+    height: 45px;
+    /* background-color: blue; */
+    top: 85%;
+    left: 50%;
+    transform: translateX(-50%);
+ }
+
+  #header .shap .dot{
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: white;
+    left: 50%;
+    transform: translateX(-50%);
+
+
+      animation: kelma 1.8s ease-in-out infinite;
+
+  }
+
+
+
+
+  @keyframes kelma {
+  0% {
+    top: 0;
+    opacity: 1;
+  }
+
+  
+
+  
+  60% {
+    top: 30px; 
+    opacity: 0; 
+  }
+
+
+
+
+  
+  100% {
+    top: 0;
+    opacity: 0; 
+  }
+}
+
+
+#header .img{
+    width: 35px;
+    height: 35px;
+    left: 0;
+    position: fixed;
+   
+    background-color: black;
+    top: 25%;
+    cursor: pointer;
+    z-index: 999;
+}
+
+/************************************ End Header Style ************************/
+
+
+/************************************* Start About Style **********************/
+
+
+#about .progress-bar{
+  background-color: #F25454;
+}
+
+/**************************************** End About Style *********************/
+
+
+
+/***************************************** Start Team Style *******************/
+
+
+#team picture .inner{ 
+
+
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(242, 84, 84, 0.8);
+  opacity:0;
+
+  transition: 1s;
+
+}
+ 
+#team figure:hover .inner,
+#team figure:hover figcaption h6{
+
+  opacity: 1;
+  color: #F25454;
+
+}
+#team figure .inner i:hover{
+  cursor: pointer;
+}
+
+
+#team figure:hover picture img{
+  transform: scale(1.3);
+}
+
+
+#team figure:hover picture{
+  overflow: hidden;
+
+}
+#team figure:hover picture img{
+  transition:1s;
+}
+
+#team button:hover{
+
+    background-color: rgba(242, 84, 84, 0.8);
+     
+}
+
+/************************************************ End Team Style ******************/
+
+
+
+/************************************************** Start Service Style ******************/
+
+
+#service .content:hover h5{
+  color: #F25454;
+}
+
+#service .content h5{
+  transition: 0.66s;
+}
+
+#service{
+  background-color: #FAFAFA;
+}
+
+/********************************************* Ende Service Style *******************/
+
+
+/********************************************* Start Client Style ********************/
+
+
+#client button{
+  width: 80px;
+  height: 80px;
+  text-indent: 0;
+}
+
+/********************************************* End Client Style *********************/
+
+
+/*********************************************** Start Contact Style *******************/
+
+#contact{
+  background-color: #FAFAFA;
+}
+
+#contact h3{
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 32px;
+}
+
+#contact .item:hover h4{
+  color: #F25454;
+}
+
+#contact .item h4{
+  transition: 0.5s;
+}
+
+.form-control:focus {
+  border-color: #F25454;
+  box-shadow: 0 0 5px #F25454;
+  outline: none;
+}
+
+#contact button{
+  background-color: #F25454;
+  width: 140px;
+  height: 45px;
+}
+
+#contact button:hover{
+    background-color: rgba(242, 84, 84, 0.8);
+}
+
+/**************************************************** End Contact Style ********************/
+
+
+
+/***************************************************** Start Dot Style *******************/
+
+
+#dot{
+  background-image: url(../Images/dotted-map.png);
+  background-position: center;
+  background-size: cover;
+  background-color: #222222;
+}
+
+
+#dot p{
+  color:#A3A7B0 ;
+}
+
+#dot span:hover{
+  color: #F25454;
+
+  border-color: #F25454 !important;
+  cursor: pointer;
+}
+#dot span{
+  transition: all 0.5s;
+}
+
+/************************************* End Dot Style ***************************/
+
+
+/************************************* Start footer Style ***************************/
+
+
+#footer .my-icon i:hover{
+
+  color: #F25454 !important;
+  cursor: pointer;
+
+}
+
+
+#footer .my-icon i{
+  
+  transition: 0.5s;
+
+}
+
+#footer .item p{
+    color:#A3A7B0 ;
+}
+
+#footer .item span:hover{
+    color: #F25454 !important;
+  cursor: pointer;
+}
+
+#footer .item span{
+
+    transition: 0.5s;
+
+}
+
+/*********************************** End footer Style ***************************/
+
+
